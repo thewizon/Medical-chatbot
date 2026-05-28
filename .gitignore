@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# AI Models
+weights/
+models/
+
+# Dataset
+data/
+
+# Outputs
+outputs/
+uploads/
+
+# Backup folders
+backups/
+frontend_backup/
+src_backup/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Mac
+.DS_Store
+
+# Env
+.env
